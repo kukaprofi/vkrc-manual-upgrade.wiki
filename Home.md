@@ -16,7 +16,7 @@ After processing given file will be updated to the version from the file header.
 
 ## Legal notice
 
-All information contained in this documentation serves only to ensure the interoperability of computer programs in think  
+All information contained in this documentation serves only to ensure the **interoperability** of computer programs in think  
 <a href="https://eur-lex.europa.eu/legal-content/en/TXT/?uri=CELEX:32009L0024" target="blank">Directive 2009/24/EC</a>
 of the European Parliament and of the Council of 23 April 2009 on the legal protection of computer programs.
 
