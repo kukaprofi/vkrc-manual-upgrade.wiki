@@ -1,10 +1,10 @@
 Welcome to the vkrc-manual-upgrade wiki!
 
-This documentation can be used to process VKRC manual upgrade of any VKRC robot program in off-line mode.
-To perform this action please install KUKA.WorkVisual for VSS v.6.0 first.
-The published script in Windows PowerShell is only a workaround for calling Kuka.WorkVisual function from dll.
-The script does not contain any original part of Kuka.WorkVisual code.
-Please read the Legal notice at the end of this page.
+This documentation can be used to process VKRC manual upgrade of any VKRC robot program in off-line mode.<br>
+To perform this action please install KUKA.WorkVisual for VSS v.6.0 first.<br>
+The published script in Windows PowerShell is only a workaround for calling Kuka.WorkVisual function from dll.<br>
+The script does not contain any original part of Kuka.WorkVisual code.<br>
+Please read the Legal notice at the end of this page.<br>
 
 
 ## Legal notice
