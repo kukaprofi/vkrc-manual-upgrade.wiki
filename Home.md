@@ -8,9 +8,7 @@ Please read the Legal notice at the end of this page.
 
 
 Please set the correct path to the Kuka.WorkVisual directory in the script on your computer. <br>
-The script accepts only one or two parameters. <br>
-The first one is always a full path to the SRC file on your computer and the optional second one is a full path to the DAT file. <br>
-The DAT file is required only for UP and Folge programs. <br>
+The script requires only one parameter - the full path to the SRC file on your computer. <br>
 After processing given file will be updated to the version from the file header. <br>
 
 
